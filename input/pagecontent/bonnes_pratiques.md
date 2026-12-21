@@ -35,6 +35,10 @@ Certains champs obligatoires dans un profil peuvent être inconnus ou non dispon
 
 Pour en savoir plus sur les stratégies à adopter (valeur inconnue, non applicable, non collectée…), consultez la page dédiée : [Missing Data - HL7 Europe Base IG](https://hl7.eu/fhir/base/missing-data.html).
 
+#### L'utilisation de codes locaux
+
+Lorsqu'un code local est utilisé (dans les éléments où cela est permis, par exemple lorsque le code n'existe pas dans les terminologies de référence), il est obligatoire de préciser l'autorité d'affectation de ce code local dans le `codeSystem` (`Coding.system`).
+
 ### Les bonnes pratiques de rédaction des guides d'implémentation
 
 #### Profilage de nouvelles ressources
