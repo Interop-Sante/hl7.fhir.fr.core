@@ -12,7 +12,7 @@ Description: "FRCoreMedicationProfile permet de décrire un médicament ou un va
 * meta.profile[fr-canonical] = Canonical(fr-core-medication)
 
 * code 1..1
-* code ^short = "Code du produit de santé. Les codes des terminologies indiquées (CIP, CIS, UCD, ATC, MV, NUVA, SMS) sont obligatoires, sauf si le code n'existe pas (exemple : préparations magistrales)"
+* code ^short = "Code du produit de santé. Les codes des terminologies indiquées (CIP, CIS, UCD, ATC, MV, NUVA, SMS) sont obligatoires, sauf si le code n'existe pas (exemple : préparations magistrales). En cas d'utilisation d'un code local, le système (autorité d'affectation du code) est obligatoire"
 * code from FRCoreValueSetMedication (extensible)
 
 // Extension définie dans IHE MPD (ihe-ext-medication-productname)
